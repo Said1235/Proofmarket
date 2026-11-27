@@ -1,0 +1,193 @@
+{
+ "ctor": {
+  "kwparams": {},
+  "params": []
+ },
+ "methods": {
+  "accept_work": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "activate_work": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ],
+    [
+     "acknowledged",
+     "bool"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "close_work": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "compute_work_id": {
+   "kwparams": {},
+   "params": [
+    [
+     "requester",
+     "string"
+    ],
+    [
+     "nonce",
+     "int"
+    ]
+   ],
+   "readonly": true,
+   "ret": "string"
+  },
+  "create_work": {
+   "kwparams": {},
+   "params": [
+    [
+     "nonce",
+     "int"
+    ],
+    [
+     "title",
+     "string"
+    ],
+    [
+     "description",
+     "string"
+    ],
+    [
+     "criteria_json",
+     "string"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "evaluate_delivery": {
+   "kwparams": {},
+   "params": [
+    [
+     "submission_id",
+     "string"
+    ],
+    [
+     "content",
+     "string"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "get_limits": {
+   "kwparams": {},
+   "params": [],
+   "readonly": true,
+   "ret": "dict"
+  },
+  "get_submission": {
+   "kwparams": {},
+   "params": [
+    [
+     "submission_id",
+     "string"
+    ]
+   ],
+   "readonly": true,
+   "ret": "dict"
+  },
+  "get_verification": {
+   "kwparams": {},
+   "params": [
+    [
+     "verification_id",
+     "string"
+    ]
+   ],
+   "readonly": true,
+   "ret": "dict"
+  },
+  "get_work": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ]
+   ],
+   "readonly": true,
+   "ret": "dict"
+  },
+  "list_verification_ids": {
+   "kwparams": {},
+   "params": [
+    [
+     "submission_id",
+     "string"
+    ]
+   ],
+   "readonly": true,
+   "ret": [
+    {
+     "$rep": "string"
+    }
+   ]
+  },
+  "submit_delivery": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ],
+    [
+     "content",
+     "string"
+    ],
+    [
+     "acknowledged",
+     "bool"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  },
+  "update_criteria": {
+   "kwparams": {},
+   "params": [
+    [
+     "work_id",
+     "string"
+    ],
+    [
+     "criteria_json",
+     "string"
+    ]
+   ],
+   "payable": false,
+   "readonly": false,
+   "ret": "null"
+  }
+ }
+}
